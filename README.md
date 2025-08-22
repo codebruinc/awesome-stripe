@@ -41,6 +41,12 @@ People manage to miss some of the core resources provided by Stripe. This list w
 
 ---
 
+## Data Migration & Import Tools
+
+* [SchemaMap](https://schemamap.app) - CSV mapper for Stripe Customers with auto-mapping and validation. Browser-only, privacy-safe. ([Source](https://github.com/codebruinc/schemamap))
+
+---
+
 ## Other Processors
 Stripe doesn't always fit a businesses use-case or meet various needs; The following processors can help in these scenarios.
 
